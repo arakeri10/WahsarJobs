@@ -1,0 +1,6 @@
+name: WahsarJobs
+main: fr.washarcraft.arakeri10.wahsarjobs.WahsarJobs
+version: '${project.version}'
+api-version: 1.18
+author: Arakeri10
+description: Plugin de Jobs WahsarCraft
